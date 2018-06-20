@@ -10,6 +10,8 @@
 
 [[windows用户注意事项]]
 
+[[macOS用户注意事项]]
+
 # English
 
 //TODO
