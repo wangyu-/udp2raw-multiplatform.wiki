@@ -1,5 +1,7 @@
 ## 功能区别
 
+跨平台版udp2raw依赖pcap,在有些平台依赖libnet,需要额外安装。linux版udp2raw不需要安装额外的软件。
+
 跨平台版udp2raw增加了新的raw-mode `easy-faketcp`，`easy-faketcp`是免iptables/防火墙规则版的`faketcp`,可以与linux服务端的`faketcp`连接。 
 
 跨平台版udp2raw仍然支持linux版的`faketcp`模式，但是没有自动添加iptables/防火墙的功能，不支持`-a` `--keep-rule` `--clear`选项。 防火墙规则需要自己用`-g`选项生成后手动添加。
