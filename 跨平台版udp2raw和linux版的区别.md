@@ -6,8 +6,7 @@
 
 跨平台版udp2raw仍然支持linux版的`faketcp`模式，但是没有自动添加iptables/防火墙的功能，不支持`-a` `--keep-rule` `--clear`选项。 防火墙规则需要自己用`-g`选项生成后手动添加。
 
-跨平台版udp2raw不支持`--lower-level`和 `--force-sock-buf`等linux平台强相关的选项，和`--fifo`等一些不常用的选项。
-
+跨平台版udp2raw不支持`--lower-level`和 `--force-sock-buf`等linux平台强相关的选项。
 
 ## 其他问题，以后会慢慢解决
 
