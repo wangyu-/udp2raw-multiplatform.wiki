@@ -12,7 +12,7 @@
 
 [[macOS用户注意事项]]
 
-[[udp2raw和UDPspeeder原生运行在windows/macOS上加速openvpn]]
+[[udp2raw+UDPspeeder+OpenVPN原生运行在windows/macOS上加速全流量]]
 
 [[udp2raw原生运行在windows/macOS上“加速”kcptun]]
 # English
