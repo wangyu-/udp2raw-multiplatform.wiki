@@ -111,4 +111,6 @@ speederv2.exe -c -l0.0.0.0:3334 -r127.0.0.1:8855 -f10:10 --mode 0 --report 10
 
 # 最后
 
-用openvpn client +前面准备好的conf文件，运行，不出意外即可连上server。本地所有流量tcp/udp/icmp都会被udp2raw和UDPspeeder加速。(但是你本地到VPS的流量默认是不走OpenVPN+udp2raw+UDPspeeder的，如果走了OpenVPN会产生环路)
+用openvpn client +前面准备好的配置文件，运行，不出意外即可连上server。本地所有流量tcp/udp/icmp都会被udp2raw和UDPspeeder加速。
+
+(但是注意你本地到VPS的流量默认是不走OpenVPN+udp2raw+UDPspeeder的，如果走了OpenVPN会产生环路)
