@@ -3,3 +3,5 @@
 跨平台版的udp2raw目前只实现了client部分，服务端需要使用[linux版repo](https://github.com/wangyu-/udp2raw-tunnel)里的Binary.
 
 [[快速入门]]
+
+[[安装libnet和pcap]]
