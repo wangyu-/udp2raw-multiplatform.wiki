@@ -6,7 +6,7 @@
 
 # 配置OpenVPN
 
-在VPS和本地安装好OpenVPN，并准备好证书和配置文件。
+在VPS和本地安装好OpenVPN，并准备好证书和配置文件。 启动OpenVPN server端，Client先不要启动。
 
 ### OpenVPN配置文件
 
