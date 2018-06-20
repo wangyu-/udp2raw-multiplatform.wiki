@@ -91,8 +91,8 @@ block-outside-dns          ### For MacOS user delete this line
 # 在服务端添加iptables规则 开启ipforward
 
 ```
-echo 1 >/proc/sys/net/ipv4/ip_forward
 iptables -t nat -A POSTROUTING -s 10.111.0.0/16 ! -d 10.111.0.0/16 -j MASQUERADE
+echo 1 >/proc/sys/net/ipv4/ip_forward
 ```
 
 # 运行udp2raw 和udpspeeder
@@ -109,7 +109,7 @@ udp2raw.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode faketcp -k passw
 speederv2.exe -c -l0.0.0.0:3334 -r127.0.0.1:8855 -f10:10 --mode 0 --report 10
 ```
 
-# 最后
+# 完成
 
 用openvpn client +前面准备好的配置文件，运行，不出意外即可连上server。本地所有流量tcp/udp/icmp都会被udp2raw和UDPspeeder加速。
 
