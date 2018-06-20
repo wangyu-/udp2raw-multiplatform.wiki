@@ -12,6 +12,8 @@
 
 [[macOS用户注意事项]]
 
+[[udp2raw原生运行在windows/macOS上“加速”kcptun]]
+
 # English
 
 //TODO
