@@ -1,5 +1,5 @@
 # 中文
 
-跨平台版的udp2raw目前只实现了client部分，服务端需要使用[udp2raw linux版repo](https://github.com/wangyu-/udp2raw-tunnel)里的Binary.
+跨平台版的udp2raw目前只实现了client部分，服务端需要使用[linux版repo](https://github.com/wangyu-/udp2raw-tunnel)里的Binary.
 
 [[快速入门]]
