@@ -20,7 +20,7 @@ pkg install libnet
 
 ##### for windows
 
-You dont need libnet at all(to run/to build). And you dont need to install pcap/winpcap to build.
+You dont need libnet/pcap to build. (though you need pcap to run the builded binary)
 
 # build 
 
