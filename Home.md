@@ -10,6 +10,8 @@
 
 [[nolibnet版和普通版的区别]]
 
+[[easyfaketcp模式注意事项]]
+
 [[windows用户注意事项]]
 
 [[macOS用户注意事项]]
