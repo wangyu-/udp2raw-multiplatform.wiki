@@ -1,4 +1,4 @@
-压缩包内可能会有2个udp2raw binary，如图：
+跨平台版udp2raw release中的压缩包内可能会有2个udp2raw binary，如图：
 
 ![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/master/images/multiplatform/mp7.PNG)
 
