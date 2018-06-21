@@ -8,11 +8,11 @@
 
 [[跨平台版udp2raw和linux版的区别]]
 
+[[nolibnet版和普通版的区别]]
+
 [[windows用户注意事项]]
 
 [[macOS用户注意事项]]
-
-[[nolibnet版和普通版的区别]]
 
 [[udp2raw+UDPspeeder+OpenVPN原生运行在windows/macOS上加速全流量]]
 
