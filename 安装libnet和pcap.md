@@ -11,12 +11,17 @@ brew install libpcap
 
 windows用户不需要安装libnet。
 
+# freeBSD用户
+```
+pkg install libpcap
+pkg install libnet
+```
+
 # Linux用户 (debian)
 ```
 apt install libnet1
 apt install libpcap
 ```
-
 
 # 注
 对于Mac或linux用户，如果你下载/自行编译的版本是nolibnet版的，也不需要安装libnet。
