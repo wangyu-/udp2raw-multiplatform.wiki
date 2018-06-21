@@ -1,9 +1,8 @@
-参考这篇文章：
-https://github.com/wangyu-/udp2raw-tunnel/blob/master/doc/kcptun_step_by_step.md
+只需要在[这篇](https://github.com/wangyu-/udp2raw-tunnel/blob/master/doc/kcptun_step_by_step.md)文章基础上做少量调整。
 
-链接里的udp2raw和kcptun client端是运行在linux上的。运行在windows和mac上只需要注意跨平台版的udp2raw没有 `-a`选项。其他的命令基本上照着敲就可以了。
+运行在windows和mac上只需要注意跨平台版的udp2raw没有 `-a`选项。
 
-原生运行在windows/macOs上，只需要把：
+原生运行在windows/macOs上，只需要把linux版的如下命令：
 
 ```
 ./udp2raw_amd64 -c -r45.66.77.88:8855 -l0.0.0.0:4000 --raw-mode faketcp -a -k"passwd"
