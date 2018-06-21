@@ -8,6 +8,8 @@
 
 udp2raw会自动检测到网卡，在大多数情况下是不用做特殊处理直接就可以用的。 但是万一自动检测失败了，也不要慌。按照下面步骤，手动指定网卡。
 
+（出现失败主要是win10系统，如果在win10的setting里手动设置了ip地址，而不是在控制面板的network and sharing center里设置的，就会失败）
+
 如果自动检测失败了，会出现如下提示：
 ![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/master/images/multiplatform/mp4.PNG)
 
