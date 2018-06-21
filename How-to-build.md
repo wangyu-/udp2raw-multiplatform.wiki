@@ -33,3 +33,8 @@ for linux use `make linux` or `make linux_nolibnet`
 for mac use `make mac` or `make mac_nolibnet`
 
 for freebsd use `make freebsd` or `make freebsd_nolibnet`
+
+(sure, if you want to build the nolibnet version, libnet dont need to be installed)
+
+for windows use `make mingw` or `make cygwin`, there is no `make mingw_nolibnet` or `make cygwin_nolibnet`. Because by default there is no libnet.
+
