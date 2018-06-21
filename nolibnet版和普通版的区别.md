@@ -4,5 +4,7 @@
 
 使用普通版需要同时安装libnet和pcap, 使用nolibnet版只需要安装pcap。  nolibnet版适合于libnet不好安装的环境。
 
+普通版因为有2种模式可选，兼容性(可能)更好。
+
 windows目前只有nolibnet版。
 
