@@ -1,3 +1,5 @@
+简单来说Linux版有一些Linux专属的功能，跨平台版支持的平台更多。
+
 ## 功能区别
 
 跨平台版udp2raw依赖pcap,在有些平台依赖libnet,需要额外安装。linux版udp2raw不需要安装额外的软件。
