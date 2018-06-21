@@ -1,10 +1,10 @@
 只需要在[这篇](https://github.com/wangyu-/udp2raw-tunnel/blob/master/doc/kcptun_step_by_step.md)文章基础上做少量调整。
 
-### 区别1
+##### 区别1
 
 需要[安装libnet和pcap](https://github.com/wangyu-/udp2raw-multiplatform/wiki/安装libnet和pcap)
 
-### 区别2
+##### 区别2
 
 windows和mac上的udp2raw没有 `-a`选项。
 
