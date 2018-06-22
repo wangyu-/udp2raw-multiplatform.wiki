@@ -17,10 +17,10 @@ windows和mac上的udp2raw没有 `-a`选项。
 
 ```
 Windows：
-udp2raw.exe -c -r45.66.77.88:8855 -l0.0.0.0:4000 --raw-mode easy-faketcp -k"passwd"
+udp2raw_mp.exe -c -r45.66.77.88:8855 -l0.0.0.0:4000 --raw-mode easy-faketcp -k"passwd"
 
 Mac：
-./udp2raw -c -r45.66.77.88:8855 -l0.0.0.0:4000 --raw-mode easy-faketcp -k"passwd"
+./udp2raw_mp -c -r45.66.77.88:8855 -l0.0.0.0:4000 --raw-mode easy-faketcp -k"passwd"
 ```
 
 当然你也可以用`-g`选项自己手动添加防火墙规则后使用原来的`faketcp`模式。
