@@ -11,7 +11,7 @@ udp2raw会自动检测到网卡，在大多数情况下是不用做特殊处理�
 （出现失败主要是win10系统，如果在win10的setting里手动设置了ip地址，而不是在控制面板的network and sharing center里设置的，就会失败）
 
 如果自动检测失败了，会出现如下提示：
-![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/master/images/multiplatform/mp4.PNG)
+![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp4.PNG)
 
 这时候就需要自己手动指定网卡了。
 
@@ -19,17 +19,17 @@ udp2raw会自动检测到网卡，在大多数情况下是不用做特殊处理�
 
 打开后如图，找到你上网所用的网卡的GUID：
 
-![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/master/images/multiplatform/mp5.PNG)
+![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp5.PNG)
 
 (如果你不想下载这个软件，也可以从注册表里查找到这个GUID，只是比较麻烦)
 
 再回到udp2raw的界面，找到跟GUID相匹配的设备名：
 
-![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/master/images/multiplatform/mp4.5.PNG)
+![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp4.5.PNG)
 
 这里是：`\Device\NPF_{52BA41D8-F673-48D4-81A9-919FF99B0F20}`
 
 在udp2raw命令末尾加上`--dev "\Device\NPF_{52BA41D8-F673-48D4-81A9-919FF99B0F20}"`后就可以正常工作了：
-![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/master/images/multiplatform/mp6.PNG)
+![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp6.PNG)
 
 （不要忘记打引号）
