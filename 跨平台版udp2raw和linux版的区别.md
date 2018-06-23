@@ -1,4 +1,4 @@
-简单来说Linux版有一些Linux专属的功能，跨平台版支持的平台更多。跨平台版udp2raw简称udp2raw_mp
+简单来说Linux版有一些Linux专属的功能，跨平台版(简称udp2raw_mp)支持的平台更多。
 
 ## 功能区别
 
