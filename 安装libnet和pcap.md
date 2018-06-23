@@ -24,4 +24,4 @@ apt install libpcap
 ```
 
 #### 注
-对于Mac或linux用户，如果你下载/自行编译的版本是nolibnet版的，也不需要安装libnet。
+对于Mac、linux或bsd用户，如果你下载/自行编译的版本是nolibnet版的，也不需要安装libnet。
