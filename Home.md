@@ -1,6 +1,7 @@
 # 中文
+跨平台版udp2raw, 简称udp2raw_mp (mp=multiplatform).
 
-跨平台版的udp2raw目前只实现了client部分，服务端需要使用[linux版repo](https://github.com/wangyu-/udp2raw-tunnel)里的Binary.
+目前只实现了client部分，服务端需要使用[linux版repo](https://github.com/wangyu-/udp2raw-tunnel)里的Binary.
 
 [[快速入门]]
 
