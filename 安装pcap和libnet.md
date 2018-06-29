@@ -25,4 +25,4 @@ apt install libnet1 #可选
 #### 注
 对于Mac、linux或bsd用户，如果你下载/自行编译的版本是nolibnet版的，只需要安装libpcap即可，不需要安装libnet。
 
-关于nolibnet版和普通版的区别，可以看 [这里](https://github.com/wangyu-/udp2raw-multiplatform/wiki/nolibnet版和普通版的区别)
+关于nolibnet版和普通版的区别，可以看 [这里](https://github.com/wangyu-/udp2raw-multiplatform/wiki/nolibnet版和普通版的区别)。
