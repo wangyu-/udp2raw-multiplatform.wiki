@@ -17,6 +17,8 @@ pkg install libpcap
 ```
 apt install libpcap
 ```
+#### 注
+如果使用的是带`_nolibnet`后缀的udp2raw, 仅安装pcap即可。
 
 ## 安装libnet (可选，非必需)
 
