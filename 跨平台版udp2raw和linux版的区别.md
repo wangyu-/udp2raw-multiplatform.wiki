@@ -2,7 +2,7 @@
 
 ## 功能区别
 
-udp2raw_mp依赖pcap,在有些平台依赖libnet,需要额外安装。linux版udp2raw不需要安装额外的软件。
+udp2raw_mp依赖pcap,需要额外安装。linux版udp2raw不需要安装额外的软件。
 
 udp2raw_mp增加了新的raw-mode `easy-faketcp`，`easy-faketcp`是免iptables/防火墙规则版的`faketcp`,可以与linux服务端的`faketcp`连接。 
 
