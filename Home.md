@@ -5,7 +5,7 @@
 
 [[快速入门]]
 
-[[安装pcap]]
+[[安装pcap和libnet]]
 
 [[跨平台版udp2raw和linux版的区别]]
 
