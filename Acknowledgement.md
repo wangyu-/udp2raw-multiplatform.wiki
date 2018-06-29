@@ -1,0 +1,11 @@
+Following people made noteworthily helped the design/implement of udp2raw-multiplatform
+
+@ccaapton for the idea of handshake with system socket[0][1] (to avoid the use of iptables)
+
+@linhua55 for the idea of handshake with system socket[0][2], and the way to manipulate windows firewalls with command line [3], and the early reseach of implementing faketcp on windows [4]
+
+[0] https://github.com/wangyu-/udp2raw-tunnel/issues/9
+[1] https://www.v2ex.com/t/382261 (comment)
+[2] https://github.com/linhua55/lkl_study/issues/11
+[3] https://github.com/wangyu-/udp2raw-tunnel/issues/41 (comment)
+[4] https://github.com/Chion82/kcptun-raw/issues/2
