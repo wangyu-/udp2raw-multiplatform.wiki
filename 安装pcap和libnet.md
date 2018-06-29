@@ -23,9 +23,7 @@ apt install libnet1 #可选
 
 ## 安装libnet (可选)
 
-如果你是Mac、linux或bsd用户，可以额外安装libnet。这样就可以使用不带`_nolibnet`后缀的版本了。
-
-关于nolibnet版和普通版的区别，可以看 [这里](https://github.com/wangyu-/udp2raw-multiplatform/wiki/nolibnet版和普通版的区别)。
+如果你是Mac、linux或bsd用户，可以额外安装libnet。这样就可以使用支持libnet的版本了。
 
 #### MAC用户
 ```
@@ -40,3 +38,7 @@ pkg install libnet
 ```
 apt install libnet1
 ```
+
+#### 注
+
+关于nolibnet版和普通版的区别，可以看 [这里](https://github.com/wangyu-/udp2raw-multiplatform/wiki/nolibnet版和普通版的区别)。
