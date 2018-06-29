@@ -1,9 +1,3 @@
-#### MAC用户
-```
-brew install libnet
-brew install libpcap
-```
-
 #### Windows用户
 下载并安装winpcap, 地址：https://www.winpcap.org/install/default.htm 。
 
@@ -11,16 +5,21 @@ brew install libpcap
 
 windows用户不需要安装libnet。
 
+#### MAC用户
+```
+brew install libpcap
+brew install libnet #可选
+```
 #### freeBSD用户
 ```
 pkg install libpcap
-pkg install libnet
+pkg install libnet #可选
 ```
 
 #### Linux用户 (debian)
 ```
-apt install libnet1
 apt install libpcap
+apt install libnet1 #可选
 ```
 
 #### 注
