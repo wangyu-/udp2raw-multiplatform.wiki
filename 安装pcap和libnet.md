@@ -7,7 +7,6 @@
 #### MAC用户
 ```
 brew install libpcap
-
 ```
 #### freeBSD用户
 ```
