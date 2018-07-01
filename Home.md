@@ -37,4 +37,4 @@ Multiplatform version of udp2raw, udp2raw_mp for short. Supports Winodws/Mac/BSD
 
 //TODO
 
-//For some not-so-important articles which havent been provide an english verison, please use google translate.
+//For some not-so-important articles which havent been provided an english verison, please use google translate.
