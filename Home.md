@@ -25,11 +25,11 @@ Multiplatform version of udp2raw, udp2raw_mp for short. Supports Winodws/Mac/BSD
 
 [[Quick Start]]
 
-[[How to build]]
-
 [[Install pcap and libnet]]
 
 [[Differences of udp2raw_mp and original udp2raw]]
+
+[[How to build]]
 
 [[Acknowledgement]]
 
