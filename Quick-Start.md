@@ -3,8 +3,6 @@ In this article, we assume you are familiar with original udp2raw, if you are no
 # Basic Usage
 
 ### Background
-假设你有一个服务监听在VPS(linux系统)的udp 7777端口上，但是你的运营商对udp有限制，你想用udp2raw来把udp流量伪装成tcp，绕过限制。你的本地电脑是Windows或MacOS系统。
-
 Assume you have a servce listen on the udp port 777 of your linux server , but a firewall restricts the udp connection in the middle.  Now you want to use udp2raw to bypass the restriction. The system of your local computer is Windows/Mac.
 
 ### Server Setup
