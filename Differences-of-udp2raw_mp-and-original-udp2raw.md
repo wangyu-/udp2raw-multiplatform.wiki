@@ -18,4 +18,4 @@ Connection of udp2raw_mp wont persist after network changing(For example,you swi
 
 There is no `--fifo` in udp2raw_mp.
 
-The random source of windows version of udp2raw_mp is pesudo random.
+The random source of windows version of udp2raw_mp is currently pesudo random, which may affect the strength of encryption.
