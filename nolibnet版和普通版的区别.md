@@ -12,3 +12,6 @@
 
 windows目前只有nolibnet版。
 
+### nolibnet版已知问题
+
+当本机是openvz虚拟机且使用的是linux系统的时候，nolibnet版不能工作。
