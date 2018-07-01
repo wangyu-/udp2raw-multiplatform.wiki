@@ -24,6 +24,8 @@
 
 [[How to build]]
 
+[[Quick Start]]
+
 [[Acknowledgement]]
 
 //TODO
