@@ -11,7 +11,3 @@
 普通版因为有2种模式可选，兼容性(可能)更好。使用普通版需要同时安装libnet和pcap, 使用nolibnet版只需要安装pcap。如果你不愿意安装libnet可以用nolibnet版的。
 
 windows目前只有nolibnet版。
-
-### nolibnet版已知兼容性问题
-
-当本机是openvz虚拟机且使用的是linux系统的时候，nolibnet版不能工作。
