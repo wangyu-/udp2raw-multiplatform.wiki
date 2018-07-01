@@ -6,7 +6,7 @@ You need to install pcap first before using udp2raw_mp. No similiar requirments 
 
 There is no option `-a` (automatically add iptables) in udp2raw_mp, also there is no `--clear` `--keep-rule` in udp2raw_mp.(but `-g` option is still there, so you can add iptables/firewall rules manually)
 
-There is a new raw-mode named `easy-faketcp` mode in udp2raw_mp. It is able to handshake with a server of `faketcp` mode, without the need of firewall rule, though the performance is not optimal.
+There is a new raw-mode named `easy-faketcp` mode in udp2raw_mp. It is able to handshake with a server of `faketcp` mode, without the help of firewall rules, though the performance is not optimal.
 
 There is no linux-specified options such as `--lower-level` and `--force-sock-buf`.
 
