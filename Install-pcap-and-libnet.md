@@ -18,7 +18,7 @@ pkg install libpcap
 apt install libpcap
 ```
 #### Note
-If you are using udp2raw_mp_nolinet, pcap is all you need to install.
+If you are using `udp2raw_mp_nolinet`, pcap is all you need to install.
 
 ## Install libnet (Optional, not necessary)
 
