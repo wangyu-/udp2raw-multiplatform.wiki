@@ -10,6 +10,12 @@ There is a new raw-mode named `easy-faketcp` mode in udp2raw_mp. It is able to h
 
 There is no linux-specified options such as `--lower-level` and `--force-sock-buf`.
 
-## Other problems
+## Other problems which may be solved in furture
 
 udp2raw_mp will exit after recovered from hibernation. Use the trick in [this link](https://github.com/wangyu-/udp2raw-tunnel/wiki/进程保活) as a work around.
+
+Connection of udp2raw_mp wont persist after network changing(For example,you switched to another wifi) as orignal udp2raw.
+
+There is no `--fifo` in udp2raw_mp.
+
+The random source of windows version of udp2raw_mp is pesudo random.
