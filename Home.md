@@ -21,12 +21,16 @@
 
 [[udp2raw原生运行在windows/macOS上“加速”kcptun]]
 # English
+Multiplatform version of udp2raw, udp2raw_mp for short. Supports Winodws/Mac/BSD/linux natively.
+Currently only client is implemented, use the udp2raw in [this repo](https://github.com/wangyu-/udp2raw-tunnel) as a compatible server.
 
 [[How to build]]
 
 [[Quick Start]]
 
 [[Install pcap and libnet]]
+
+[[Difference of udp2raw_mp and original udp2raw]]
 
 [[Acknowledgement]]
 
