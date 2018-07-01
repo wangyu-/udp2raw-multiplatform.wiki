@@ -1,72 +1,75 @@
-本文需要你已经熟悉了udp2raw的基本原理，如果不熟悉，请先去 https://github.com/wangyu-/udp2raw-tunnel 了解。
+In this article, we assume you are familiar with original udp2raw, if you are not,  check https://github.com/wangyu-/udp2raw-tunnel and come back later.
 
-# 基本使用
+# Basic Usage
 
-### 背景
+### Background
 假设你有一个服务监听在VPS(linux系统)的udp 7777端口上，但是你的运营商对udp有限制，你想用udp2raw来把udp流量伪装成tcp，绕过限制。你的本地电脑是Windows或MacOS系统。
 
-### 服务端配置
+Assume you have a servce listen on the udp port 777 of your linux server , but a firewall restricts the udp connection in the middle.  Now you want to use udp2raw to bypass the restriction. The system of your local computer is Windows/Mac.
 
-在VPS上下载服务端并解压，地址：https://github.com/wangyu-/udp2raw-tunnel/releases
+### Server Setup
 
-运行如下命令：
+Download an run udp2raw server on VPS，address：https://github.com/wangyu-/udp2raw-tunnel/releases
+
+Use following commands：
 
 ```bash
 # Run at server side:
 ./udp2raw_amd64 -s -l0.0.0.0:4096 -r 127.0.0.1:7777  -a -k "passwd" --raw-mode faketcp
 ```
-(如果你需要udp2raw服务端在ssh退出后仍然继续运行，只需了解一下nohup/screen/tmux中任意一个的使用方法)
+(if you want to keep udp2raw running after ssh exited，goole for the usage of either of nohup/screen/tmux)
 
-### 客户端配置
+### Client Setup
 
-安装pcap，具体内容见 [这里](https://github.com/wangyu-/udp2raw-multiplatform/wiki/安装pcap和libnet)。
+Install pcap, for details check [this link](https://github.com/wangyu-/udp2raw-multiplatform/wiki/Install-pcap-and-libnet)。
 
-下载客户端并解压，地址在 [这里](https://github.com/wangyu-/udp2raw-multiplatform/releases) 。(对于有些平台，压缩包内可能会有2个文件，选择带`_nolibnet`后缀的那个。为了敲命令方便，下载后可以自行把文件名中的`_nolibnet`后缀删去；下文均以文件名中不带`_nolibnet`做演示)
+Download udp2raw clients，from [this link](https://github.com/wangyu-/udp2raw-multiplatform/releases) .(For some platforms, there might be two files in the tar ball, use the one with `_nolibnet` suffix. For easier typing, you can delete the suffix of `_nolibnet` manullay. In the following article, we will assume you have already removed the `_nolibnet` suffix).
 
 ```
 # Run at client side
 udp2raw_mp.exe -c -l0.0.0.0:3333  -r44.55.66.77:4096 -k "passwd" --raw-mode easy-faketcp
 ```
-##### 提示
-easy-faketcp是跨平台版的udp2raw新增的一个raw模式，可以与faketcp模式的server通信，而不用添加iptables/防火墙规则。
+##### Note
+easy-faketcp is a new mode of udp2raw_mp，its able to commuicate with a server of `faketcp`，without the need of adding iptables/firewalls rules .
 
-### 运行效果
-##### server端输出
+### How it looks like now
+##### Server Output
 ![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp1.PNG)
 
-##### client端输出 
+##### Client Output 
 ![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp2.PNG)
 
-(我用的是msys2自带的shell,并且使用了`--enable-color`所以是有颜色的。如果你直接在windows的cmd里运行，输出是白色的)
+(There is color on my side, because I am using msys2 shell and added the option of `--enable-color`. If you are using cmd/powershell in windows, there is no color)
 
-### 完成
+### Finish
 
-这样就可以了。 现在，在Windows/MacOS上访问本机的3333即相当于访问VPS的7777端口，通过udp2raw的所有流量都会被混淆成tcp。
+Everthing is done.  Now, connecting to 127.0.0.1:3333 (udp) is equivalent to connecting to udp port 7777 on VPS, every udp traffic will be "faked" to tcp, no udp traffic will be exposed.
 
-# 进阶使用
+# Advanced Usage
 
-前面提到的easy-faketcp模式虽然方便，但是跟原来的faketcp模式比性能、稳定性要差一些。 只要稍微进行一些额外操作，就可以使用faketcp模式，推荐使用。 
+`easy-faketcp` mode is easy but not optimal in performance. With a few addition steps, you can use the `faketcp` mode with better performance, its suggested to use `faketcp` mode.
 
-首先用`-g`选项生成udp2raw faketcp模式所需的防火墙规则：
+First , use `-g` options to generate the needed firwall rules.
 ```
 udp2raw_mp.exe -c -l0.0.0.0:3333  -r44.55.66.77:4096 -k "passwd" --raw-mode faketcp -g
 ```
-执行后的效果：
+
+Expected Outputs：
 
 ![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp3.PNG)
 
-比如在windows上，使用：
+For example , on windows上，usage：
 ```
 netsh advfirewall firewall add rule name=udp2raw protocol=TCP dir=in remoteip=44.55.66.77/32 remoteport=4096 action=block
 netsh advfirewall firewall add rule name=udp2raw protocol=TCP dir=out remoteip=44.55.66.77/32 remoteport=4096 action=block
 ```
 
-只要照着敲就可以了。
+Just copy and paste and run。
 
-最后去掉`-g`选项，运行udp2raw：
+Delete `-g` optional ，run udp2raw again：
 
 ```
 udp2raw_mp.exe -c -l0.0.0.0:3333  -r44.55.66.77:4096 -k "passwd" --raw-mode faketcp
 ```
 
-完成。这样就可以使用效率和稳定性更好的faketcp模式了。  而且此方法还可以使用icmp模式，把udp流量混淆成icmp流量。
+Done, so you can use the more performanced `faketcp` mode. In this way, you can also use `icmp mode`(which turns udp traffic into `icmp` of course).
