@@ -10,6 +10,6 @@ There is a new raw-mode named `easy-faketcp` mode in udp2raw_mp. It is able to h
 
 There is no linux-specified options such as `--lower-level` and `--force-sock-buf`.
 
-## other problems
+## Other problems
 
 udp2raw_mp will exit after recovered from hibernation. Use the trick in [this link](https://github.com/wangyu-/udp2raw-tunnel/wiki/进程保活) as a work around.
