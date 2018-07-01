@@ -3,7 +3,7 @@ In this article, we assume you are familiar with original udp2raw, if you are no
 # Basic Usage
 
 ### Background
-Assume you have a servce listen on the udp port 777 of your linux server , but a firewall restricts the udp connection in the middle.  Now you want to use udp2raw to bypass the restriction. The system of your local computer is Windows/Mac.
+Assume you have a servce listening at udp port 7777 of your linux server , but a firewall restricts the udp connection in the middle.  Now you want to use udp2raw to bypass the restriction. The system of your local computer is Windows/Mac.
 
 ### Server Setup
 
