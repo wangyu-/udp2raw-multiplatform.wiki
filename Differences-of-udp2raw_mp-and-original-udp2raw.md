@@ -4,7 +4,7 @@ Simply speaking, the original udp2raw has more features, udp2raw_mp supports mor
 
 You need to install pcap first before using udp2raw_mp. No similiar requirments for orginal udp2raw.
 
-There is no option `-a` (automatically add iptables) in udp2raw_mp, also there is no `--clear` `--keep-rule` in udp2raw_mp.(but `-g` option is still there, so you can add iptables/firewall rules manually). In other words, in udp2raw_mp, its users' responsibility to manage iptables/firewall rules.
+There is no option `-a` (automatically add iptables) in udp2raw_mp, also there is no `--clear` `--keep-rule` in udp2raw_mp.(but `-g` option is still there, so you can add iptables/firewall rules manually). In other words, in udp2raw_mp, it's users' responsibility to manage iptables/firewall rules.
 
 There is a new raw-mode named `easy-faketcp` mode in udp2raw_mp. It is able to handshake with a server of `faketcp` mode, without the help of firewall rules, though the performance is not optimal.
 
