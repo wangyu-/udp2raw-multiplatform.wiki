@@ -12,7 +12,7 @@ There is no linux-specified options such as `--lower-level` and `--force-sock-bu
 
 ## Other problems which may be solved in furture
 
-udp2raw_mp will exit after recovered from hibernation. Use the trick in [this link](https://github.com/wangyu-/udp2raw-tunnel/wiki/进程保活) as a work around.
+udp2raw_mp will exit after recovered from hibernation. Use the trick in [this link](https://github.com/wangyu-/udp2raw-tunnel/wiki/进程保活) as a workaround.
 
 Connection of udp2raw_mp wont persist after network changing(For example,you switched to another wifi) as orignal udp2raw.
 
