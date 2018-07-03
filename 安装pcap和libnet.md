@@ -4,6 +4,7 @@
 
 也可使用npcap，据说性能更好一些，地址：https://nmap.org/npcap/
 
+(安装时一路next即可)
 #### MAC用户
 ```
 brew install libpcap
