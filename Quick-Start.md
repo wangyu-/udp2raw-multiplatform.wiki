@@ -45,7 +45,7 @@ Everthing is done.  Now, connecting to 127.0.0.1:3333 (udp) is equivalent to con
 
 # Advanced Usage
 
-`easy-faketcp` mode is easy but not optimal in performance. With a few addition steps, you can use the `faketcp` mode with better performance, its suggested to change to `faketcp` mode.
+`easy-faketcp` mode is easy but not optimal. With a few addition steps, you can use the `faketcp` mode for better performance/stability, its suggested to use `faketcp` mode.
 
 First , use `-g` options to generate the needed firwall rules.
 ```
