@@ -32,10 +32,10 @@ easy-faketcp is a new mode of udp2raw_mp，its able to commuicate with a server 
 
 ### How it looks like now
 ##### Server Output
-![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp1.PNG)
+![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/mp/images/multiplatform/mp1.PNG)
 
 ##### Client Output 
-![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp2.PNG)
+![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/mp/images/multiplatform/mp2.PNG)
 
 (There is color on my side, because I am using msys2 shell and added the option of `--enable-color`. If you are using cmd/powershell in windows, there is no color.)
 
@@ -54,7 +54,7 @@ udp2raw_mp.exe -c -l0.0.0.0:3333  -r44.55.66.77:4096 -k "passwd" --raw-mode fake
 
 Expected Outputs：
 
-![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp3.PNG)
+![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/mp/images/multiplatform/mp3.PNG)
 
 For example , on windows，use：
 ```
