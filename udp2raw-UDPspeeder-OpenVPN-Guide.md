@@ -49,6 +49,7 @@ sndbuf 2000000      ##### important
 rcvbuf 2000000      ##### important
 txqueuelen 4000     ##### suggested
 
+replay-window 2000  ##### suggested
 ```
 
 ##### Client Side
@@ -79,6 +80,8 @@ mssfix 1200         ##### very important
 
 sndbuf 2000000      ##### important
 rcvbuf 2000000      ##### important
+
+replay-window 2000  ##### suggested
 
 route 44.55.66.77 255.255.255.255 net_gateway
 redirect-gateway def1
