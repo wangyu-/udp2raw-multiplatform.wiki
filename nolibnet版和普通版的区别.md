@@ -1,6 +1,6 @@
 跨平台版udp2raw release中的压缩包内可能会有2个udp2raw binary，如图：
 
-![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/portable/images/multiplatform/mp7.PNG)
+![image](https://github.com/wangyu-/udp2raw-multiplatform/blob/mp/images/multiplatform/mp7.PNG)
 
 
 ### 区别
