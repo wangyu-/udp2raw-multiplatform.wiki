@@ -108,7 +108,7 @@ echo 1 >/proc/sys/net/ipv4/ip_forward
 
 ### at client side
 ```
-udp2raw_mp.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode easyfaketcp -k passwd
+udp2raw_mp.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode easyfaketcp -k passwd  #or add firewall rules and use faketcp mode
 speederv2.exe -c -l0.0.0.0:3333 -r127.0.0.1:8855 -f10:10 --mode 0 --report 10
 ```
 
