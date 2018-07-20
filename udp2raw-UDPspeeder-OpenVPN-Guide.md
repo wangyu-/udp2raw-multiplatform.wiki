@@ -120,7 +120,7 @@ speederv2.exe -c -l0.0.0.0:3333 -r127.0.0.1:8855 -f10:10 --mode 0 --report 10
 ###### note
 For linux client, run udp2raw with:
 ```
-udp2raw_mp.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode faketcp -k passwd -a  
+./udp2raw -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode faketcp -k passwd -a  
 ```
 (as `-a` works only on linux)
 
