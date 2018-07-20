@@ -4,6 +4,11 @@
 
 (If you cant see the image clearly, open it in a new tab)
 
+# Requirements
+Server is assumed to be linux (since iptables is used).
+
+Client can be windows/mac/linux.
+
 # OpenVPN Setup
 
 Install OpenVPN at server and client side，using the following conf file. Start openvpn at server side, do not run client at the moment
