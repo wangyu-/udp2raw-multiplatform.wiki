@@ -117,7 +117,6 @@ linux用户用如下命令运行udp2raw：
 ```
 udp2raw_mp.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode faketcp -k passwd -a  
 ```
-(as `-a` works only on linux)
 
 # 完成
 
