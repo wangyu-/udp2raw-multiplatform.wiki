@@ -117,6 +117,13 @@ udp2raw_mp.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode easyfaketcp -
 speederv2.exe -c -l0.0.0.0:3333 -r127.0.0.1:8855 -f10:10 --mode 0 --report 10
 ```
 
+###### note
+For linux user, run udp2raw with:
+```
+udp2raw_mp.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode faketcp -k passwd -a  
+```
+(-a works only on linux)
+
 # Finish
 
 Run openvpn client with the prepared conf file. If no exception happens, openvpn will connect successfully. All traffic tcp/udp/icmp will be speeded-up by udp2raw and UDPspeeder.
