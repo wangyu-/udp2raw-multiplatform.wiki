@@ -2,7 +2,7 @@
 
 ##### 区别1
 
-需要[安装pcap](https://github.com/wangyu-/udp2raw-multiplatform/wiki/安装libnet和pcap)
+需要[安装pcap](https://github.com/wangyu-/udp2raw-multiplatform/wiki/安装pcap和libnet)
 
 ##### 区别2
 
