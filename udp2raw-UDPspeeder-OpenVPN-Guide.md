@@ -5,7 +5,7 @@
 (If you cant see the image clearly, open it in a new tab)
 
 # Requirements
-Server is assumed to be linux (since iptables is used).
+Server is assumed to be linux in this tutorial.
 
 Client can be windows/mac/linux.
 
