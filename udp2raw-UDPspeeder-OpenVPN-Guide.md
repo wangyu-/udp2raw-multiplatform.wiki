@@ -122,7 +122,7 @@ For linux client, run udp2raw with:
 ```
 udp2raw_mp.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode faketcp -k passwd -a  
 ```
-(-a works only on linux)
+(as `-a` works only on linux)
 
 # Finish
 
