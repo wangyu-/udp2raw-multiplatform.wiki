@@ -91,7 +91,7 @@ replay-window 2000  ##### suggested
 route 44.55.66.77 255.255.255.255 net_gateway
 redirect-gateway def1
 dhcp-option DNS 8.8.8.8
-block-outside-dns          ### For MacOS user delete this line
+block-outside-dns          ### For non-Windows user delete this line
 #route 0.0.0.0 128.0.0.0
 #route 128.0.0.0 128.0.0.0
 ```
