@@ -6,7 +6,7 @@
 
 # 配置OpenVPN
 
-在VPS和本地安装好OpenVPN，并准备好证书和配置文件。 启动OpenVPN server端，Client先不要启动。
+在VPS(linux系统)和本地安装好OpenVPN，并准备好证书和配置文件。 启动OpenVPN server端，Client先不要启动。
 
 ### OpenVPN配置文件
 
@@ -111,6 +111,13 @@ echo 1 >/proc/sys/net/ipv4/ip_forward
 udp2raw_mp.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode easyfaketcp -k passwd  #或者添加防火墙规则后用faketcp模式
 speederv2.exe -c -l0.0.0.0:3333 -r127.0.0.1:8855 -f10:10 --mode 0 --report 10
 ```
+###### note
+
+linux用户用如下命令运行udp2raw：
+```
+udp2raw_mp.exe -c -r44.55.66.77:20001 -l 127.0.0.1:8855 --raw-mode faketcp -k passwd -a  
+```
+(as `-a` works only on linux)
 
 # 完成
 
