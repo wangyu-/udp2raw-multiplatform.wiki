@@ -45,7 +45,8 @@ status /etc/openvpn/openvpn-status.log
 verb 3
 mute 20
 
-comp-lzo no
+comp-lzo no   #this option is deprecated since openvpn2.4. For 2.4 and above, use "compress" instead
+#compress
 
 fragment 1200       ##### very important    you can turn it up a bit. but, the lower the safer
 mssfix 1200         ##### very important
@@ -78,7 +79,8 @@ keepalive 3 20
 verb 3
 mute 20
 
-comp-lzo no
+comp-lzo no   #this option is deprecated since openvpn2.4. For 2.4 and above, use "compress" instead
+#compress
 
 fragment 1200       ##### very important    you can turn it up a bit. but, the lower the safer
 mssfix 1200         ##### very important
