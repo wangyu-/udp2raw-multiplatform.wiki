@@ -4,7 +4,7 @@
 
 
 ### 区别
-普通版(无后缀的版本)使用libnet或pcap发送数据,pcap接收数据。nolibnet版只支持用pcap发送数据，接收数据跟普通版本一样用pcap。
+普通版(无后缀的版本)同时支持libnet或pcap发送数据,pcap接收数据。nolibnet版只支持用pcap发送数据，接收数据跟普通版本一样用pcap。
 
 普通版默认使用libnet发送数据，如果要使用pcap发送数据，只需要加上参数`--pcap-send`，这样普通版就工作在和nolibnet版一样的模式了。
 
