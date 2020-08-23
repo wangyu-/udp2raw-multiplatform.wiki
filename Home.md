@@ -1,4 +1,4 @@
-NEWS (2020/07/15): The codes in this repo have been merge back to [udp2raw main repo](https://github.com/wangyu-/udp2raw-tunnel). Now this repo is only for binaries releasing and issue disscussion.
+NEWS (2020/07/15): The codes in this repo have been merge back to [udp2raw main repo](https://github.com/wangyu-/udp2raw-tunnel). Now this repo is only for binaries releasing and issue disscussion and holding related wiki articles.
 
 # English
 Multiplatform version of udp2raw, udp2raw_mp for short. Supports Winodws/Mac/BSD/linux natively. Currently only client is implemented, use the udp2raw in [this repo](https://github.com/wangyu-/udp2raw-tunnel) as a compatible server.
