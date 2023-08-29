@@ -19,6 +19,9 @@ Multiplatform version of udp2raw, udp2raw_mp for short. Supports Winodws/Mac/BSD
 
 //For some not-so-important articles which havent been provided an english verison, please use google translate.
 
+### Note:
+
+The `libpcap` (library depended by `udp2raw_mp`) is not very well supported on windows. For better compatiblity I suggest to run linux version on router or virtual machine if possible.
 # 中文
 
 [[中文文章]]
