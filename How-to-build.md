@@ -1,3 +1,5 @@
+**this is article OUTDATED, please refer to https://github.com/wangyu-/udp2raw/wiki/How-to-build**
+
 # install pcap ,and libnet(if necessary)
 
 ##### for linux (debian)
